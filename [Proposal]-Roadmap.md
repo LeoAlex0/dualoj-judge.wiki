@@ -6,6 +6,7 @@
 - Problem-setting tools 
 - Problem judge
 - Basic user management (mainly authentication)
+- Templates for problem setters (needed by [@xywsxp](https://github.com/xywsxp))
 
 ## Nice-to-haves
 
@@ -46,3 +47,7 @@
 - Support above scenarios
 - On-demand API: GraphQL 
 - Maintain events, +Message queue to ensure consistency...
+
+## UX
+
+- Template for problem-setter (template rescritions)
